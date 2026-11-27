@@ -1,0 +1,80 @@
+/* Блок с блюдами */
+.dishes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+/* Карточка блюда */
+.dish {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 40px;
+  border: 2px solid transparent;
+  border-radius: 35px;
+  background-color: white;
+  filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+  cursor: pointer;
+}
+
+.dish:hover {
+  border-color: tomato;
+}
+
+.dish-img {
+  display: block;
+  width: 100%;
+  border-radius: 35px;
+}
+
+.dish p {
+  margin: 0;
+}
+
+.dish-price {
+  margin-top: 20px;
+  font-size: 24px;
+}
+
+.dish-name {
+  flex-grow: 1;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.dish-weight {
+  font-size: 18px;
+  color: gray;
+}
+
+.dish-btn {
+  margin-top: 10px;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 10px;
+  background-color: #f1eee9;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.dish:hover .dish-btn {
+  background-color: #d9d4cc;
+}
+
+/* ---------- Адаптивность ---------- */
+@media (max-width: 800px) {
+  .dishes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  h2 {
+    text-align: center;
+  }
+
+  .dishes {
+    grid-template-columns: 1fr;
+  }
+}
