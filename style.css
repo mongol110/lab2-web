@@ -12,7 +12,6 @@ body {
   min-height: 100%;
   margin: 0;
   padding: 0;
-  max-width: 1080px;
   font-family: 'Montserrat', sans-serif;
   font-size: 20px;
   font-weight: 400;
@@ -201,4 +200,12 @@ a:hover {
     padding: 8px 5px;
     font-size: 16px;
   }
+}
+
+/* Ширина контента; подвал во всю ширину */
+.header,
+.main,
+.order {
+  width: 100%;
+  max-width: 1080px;
 }
